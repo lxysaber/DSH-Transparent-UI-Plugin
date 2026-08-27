@@ -39,6 +39,11 @@
   background: transparent;
 }
 
+[data-dsh-aqua] body .dshDesktopConversationSurface,
+[data-dsh-aqua] body .dshDesktopDetailsSurface {
+  background: transparent;
+}
+
 /* The header card floats ABOVE the transcript: the scroll body slides up
    behind the frosted glass (negative margin) and its padding starts content
    below the card, so scrolling text passes under the header and stays
